@@ -1,0 +1,10 @@
+Begin by opening file "ADT Bag Array of Objects Implementation Download ADT Bag Array of Objects Implementation"
+
+=== WRITE and TEST the Functions below:
+
+void most_expensive ( ) (shows the most expensive item)
+void show_reverse ( ) (shows everything in the bag in reverse order of showItems() )
+void get_frequency (Item item) (show how many times an Item (the name) appears in the bag)
+bool delete_item (Item item) (delete 1 item (based on the name), shift array elements to the left, return true if successful
+int get_index_of (Item item) (returns the index of an item (based on the name) )
+double sum_of_all ( ) (returns the sum of all Items)

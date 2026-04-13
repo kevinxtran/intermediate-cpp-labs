@@ -1,0 +1,3 @@
+Type up and get the Hash table from class slides to work.
+
+Show your sample test run at the bottom of your code using a multiline comment

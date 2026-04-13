@@ -1,0 +1,6 @@
+Type up the sample program and get it to work, then:
+
+add the private Property weight (decimal number) 
+add the public Actions that change and show the property: showWeight and changeWeight
+
+Submit your file as p2.cpp

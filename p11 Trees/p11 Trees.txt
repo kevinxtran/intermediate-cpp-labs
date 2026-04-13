@@ -1,0 +1,10 @@
+Use the TreesLinks to an external site. lecture to Implement and test the following tree methods:
+
+insert
+traverse
+inOrder
+preOrder
+postOrder
+minimum
+maximum
+displayTree()

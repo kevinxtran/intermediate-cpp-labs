@@ -1,0 +1,7 @@
+Topics Covered -
+Week 1: Software Life Cycle, ADT, OOP
+Week 2: ADT Bag, Sorting Algorithms
+Week 3: Stack, Queue, Linked List (LL)
+Week 4: Circular and Double-Ended LL, Priority Queue 
+Week 5: Recursion, Tree
+Week 6: Hash Table, Heap, Graph 

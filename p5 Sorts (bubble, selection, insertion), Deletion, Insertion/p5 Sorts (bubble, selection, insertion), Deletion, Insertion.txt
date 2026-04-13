@@ -1,0 +1,15 @@
+Use examples from Bubble, Selection, and Insertion Sorts.docx to add (and test!) the following methods (functions) to your EncapsulatedArray class
+
+- void swap (int index1, int index2) { swaps two elements of the same array provided index1 and index2}
+
+- void bubbleSort ( ) { uses the bubble sort algorithm implementation to sort the encapsulated array}
+
+- void selectSort ( ) { uses the select sort algorithm implementation to sort the encapsulated array}
+
+- void insertSort ( ) { uses the insert sort algorithm implementation to sort the encapsulated array}
+
+- void deleteIndex (int index_to_delete) { deletes an element at index_to_delete, shifts-left elements on top of deleted element }
+
+- void noDups ( ) { removes all duplicates from a sorted array, shifts-left elements on top of deleted elements }
+
+- void  insert_in_order ( int number_to_insert ) { insert a number in the correct order, in an already sorted array }
